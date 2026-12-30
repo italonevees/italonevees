@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/topo-celular.svg">
-  <img src="assets/topo.svg" width="100%" alt="Ítalo Neves, GTM Engineer. Construo os sistemas por trás do funil: dados, automações, integrações e IA.">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/topo-celular.svg">
+  <img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/topo.svg" width="100%" alt="Ítalo Neves, GTM Engineer. Construo os sistemas por trás do funil: dados, automações, integrações e IA.">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@ São 5 anos em copy, funis, perpétuos e lançamentos. No caminho, passei a cons
 
 ## No ar
 
-<a href="https://italoneves.vercel.app"><img src="assets/projeto-grafo.svg" width="400" alt="Links em grafo: abrir a página"></a> <a href="https://jogo-lyart-one-22.vercel.app"><img src="assets/projeto-jogo.svg" width="400" alt="Jogo do número secreto: jogar"></a>
+<a href="https://italoneves.vercel.app"><img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/projeto-grafo.svg" width="400" alt="Links em grafo: abrir a página"></a> <a href="https://jogo-lyart-one-22.vercel.app"><img src="assets/projeto-jogo.svg" width="400" alt="Jogo do número secreto: jogar"></a>
 
 Código: [links em grafo](https://github.com/italonevees/italo-links) · [jogo do número secreto](https://github.com/italonevees/Jogo-do-n-mero-secreto)
 
@@ -25,8 +25,8 @@ Código: [links em grafo](https://github.com/italonevees/italo-links) · [jogo d
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/trajetoria-celular.svg">
-  <img src="assets/trajetoria.svg" width="100%" alt="Trajetória: copy, funis, perpétuos e lançamentos se juntam a automação, dados e IA em GTM Engineer. Depois vêm Java, SQL e APIs e um SaaS em construção.">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/trajetoria-celular.svg">
+  <img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/trajetoria.svg" width="100%" alt="Trajetória: copy, funis, perpétuos e lançamentos se juntam a automação, dados e IA em GTM Engineer. Depois vêm Java, SQL e APIs e um SaaS em construção.">
 </picture>
 </p>
 
