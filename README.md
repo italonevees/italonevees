@@ -17,7 +17,7 @@ São 5 anos em copy, funis, perpétuos e lançamentos. No caminho, passei a cons
 
 ## No ar
 
-<a href="https://italoneves.vercel.app"><img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/projeto-grafo.svg" width="400" alt="Links em grafo: abrir a página"></a> <a href="https://jogo-lyart-one-22.vercel.app"><img src="assets/projeto-jogo.svg" width="400" alt="Jogo do número secreto: jogar"></a>
+<a href="https://italoneves.vercel.app"><img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/projeto-grafo.svg" width="400" alt="Links em grafo: abrir a página"></a> <a href="https://jogo-lyart-one-22.vercel.app"><img src="https://raw.githubusercontent.com/italonevees/italonevees/main/assets/projeto-jogo.svg" width="400" alt="Jogo do número secreto: jogar"></a>
 
 Código: [links em grafo](https://github.com/italonevees/italo-links) · [jogo do número secreto](https://github.com/italonevees/Jogo-do-n-mero-secreto)
 
